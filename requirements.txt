@@ -1,0 +1,7 @@
+pandas
+pyarrow
+duckdb
+rapidfuzz
+pyyaml
+streamlit
+apache-airflow
